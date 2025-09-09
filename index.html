@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Axiocréa | Création de sites web professionnels</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta
+      name="description"
+      content="Axiocréa crée des sites web professionnels pour entreprises, associations et particuliers. Création, innovation, design et technologie à votre service."
+    />
+    <meta
+      name="keywords"
+      content="Axiocréa, création, innovation, design, technologie, site web, professionnel, entreprise, association"
+    />
+    <meta name="author" content="Axiocréa Team" />
+    <!-- Open Graph for social sharing -->
+    <meta
+      property="og:title"
+      content="Axiocréa | Création de sites web professionnels"
+    />
+    <meta
+      property="og:description"
+      content="Axiocréa crée des sites web professionnels pour tous. Création, innovation, design et technologie à votre service."
+    />
+    <!-- //TODO: Remplacer URL_DE_VOTRE_IMAGE_DE_PRESENTATION par le lien de votre
+    image de présentation. -->
+    <meta property="og:image" content="URL_DE_VOTRE_IMAGE_DE_PRESENTATION" />
+    <meta property="og:type" content="website" />
+    <!-- //TODO: Remplacer votre-nom par le nom de votre site web. -->
+    <meta property="og:url" content="https://votre-nom.netlify.app/" />
+    <!-- Favicon (optional) -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar-logo">
+        <a href="/">Axiocréa</a>
+      </div>
+      <button class="navbar-toggle" id="navbarToggle" aria-label="Menu">
+        &#9776;
+      </button>
+      <nav class="navbar-links" id="navbarLinks">
+        <a href="#projects">Projets</a>
+        <a href="#offers">Offres</a>
+        <a href="#" id="contactBtn">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Bienvenue chez Axiocréa</h1>
+        <p>
+          Nous créons des sites web professionnels, modernes et adaptés à tous :
+          entreprises, associations et particuliers.<br />
+          Design, innovation et technologie à votre service.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">Voir nos projets</a>
+          <a href="#offers" class="btn-secondary">Nos offres</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="closeModal">&times;</span>
+        <h2>Contactez-nous</h2>
+        <form>
+          <input type="text" placeholder="Votre nom" required />
+          <input type="email" placeholder="Votre email" required />
+          <textarea placeholder="Votre message" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </div>
+    <section id="projects" class="projects-section">
+      <h2>Nos Projets</h2>
+      <div class="projects-list">
+        <div class="project-card">
+          <h3>Site Vitrine Entreprise</h3>
+          <p>
+            Un site moderne pour présenter votre activité et attirer de nouveaux
+            clients.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>Portfolio Créatif</h3>
+          <p>
+            Un portfolio élégant pour mettre en valeur vos réalisations et
+            compétences.
+          </p>
+        </div>
+        <div class="project-card">
+          <h3>Site Associatif</h3>
+          <p>
+            Un site dynamique pour fédérer vos membres et partager vos actions.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="offers" class="offers-section">
+      <h2>Nos Offres</h2>
+      <div class="offers-list">
+        <div class="offer-card">
+          <h3>Pack Essentiel</h3>
+          <p>Site vitrine simple, design personnalisé, optimisation mobile.</p>
+        </div>
+        <div class="offer-card">
+          <h3>Pack Pro</h3>
+          <p>
+            Site complet, fonctionnalités avancées, référencement SEO inclus.
+          </p>
+        </div>
+        <div class="offer-card">
+          <h3>Pack Sur-Mesure</h3>
+          <p>Solution personnalisée selon vos besoins spécifiques.</p>
+        </div>
+      </div>
+    </section>
+    <button id="backToTop" title="Retour en haut">&#8679;</button>
+    <footer class="footer">
+      <div>&copy; 2025 Axiocréa. Tous droits réservés.</div>
+      <div>
+        <a href="#contact" id="footerContact">Contact</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
